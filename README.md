@@ -1,5 +1,7 @@
 # renkeimap — IT連携マップ for developers and AI agents
 
+[![mcptry](https://mcptry.com/badge/jp.renkeimap/renkeimap-info)](https://mcptry.com/servers/jp.renkeimap/renkeimap-info)
+
 **English summary.** [RenkeiMap (IT連携マップ)](https://renkeimap.jp/) is an independent, third-party map of the business systems used by Japanese companies: whether two systems can exchange data, by which route (API, file, screen), how you authenticate, and whether the service is up right now. Every fact carries a source URL and the date we checked it. This repository lets your AI agent use that map: a read-only [MCP server](https://renkeimap.jp/mcp) (no account, no key) and a plugin/skill for Claude Code, Gemini CLI, Antigravity and Codex.
 
 ---
