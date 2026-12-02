@@ -3,7 +3,7 @@
  "license": "CC-BY-4.0",
  "attribution": "IT連携マップ（https://renkeimap.jp/）",
  "about": "https://renkeimap.jp/",
- "count": 79,
+ "count": 84,
  "specs": [
   {
    "slug": "andpad",
@@ -76,6 +76,24 @@
    "basis": "measured",
    "checked_on": "2026-08-14",
    "url": "https://renkeimap.jp/system/clius"
+  },
+  {
+   "slug": "cloudsign",
+   "name": "クラウドサイン",
+   "kind": "api_spec",
+   "spec_url": "https://help.cloudsign.jp/ja/articles/936884",
+   "basis": "vendor",
+   "checked_on": "2026-10-28",
+   "url": "https://renkeimap.jp/system/cloudsign"
+  },
+  {
+   "slug": "cloudsign",
+   "name": "クラウドサイン",
+   "kind": "api_spec",
+   "spec_url": "https://api.swaggerhub.com/apis/CloudSign/cloudsign-web_api/0.37.2",
+   "basis": "measured",
+   "checked_on": "2026-10-28",
+   "url": "https://renkeimap.jp/system/cloudsign"
   },
   {
    "slug": "comiru",
@@ -255,7 +273,7 @@
    "slug": "hubspot",
    "name": "HubSpot",
    "kind": "api_spec",
-   "spec_url": "https://developers.hubspot.com/docs/reference/api/overview",
+   "spec_url": "https://developers.hubspot.jp/docs/api-reference/latest/overview",
    "basis": "vendor",
    "checked_on": "2026-08-09",
    "url": "https://renkeimap.jp/system/hubspot"
@@ -397,6 +415,15 @@
    "url": "https://renkeimap.jp/system/line-works"
   },
   {
+   "slug": "microsoft-365",
+   "name": "Microsoft 365",
+   "kind": "api_spec",
+   "spec_url": "https://learn.microsoft.com/ja-jp/graph/use-the-api",
+   "basis": "vendor",
+   "checked_on": "2026-11-23",
+   "url": "https://renkeimap.jp/system/microsoft-365"
+  },
+  {
    "slug": "microsoft-excel",
    "name": "Microsoft Excel",
    "kind": "api_spec",
@@ -505,6 +532,24 @@
    "basis": "vendor",
    "checked_on": "2026-08-10",
    "url": "https://renkeimap.jp/system/movo-berth"
+  },
+  {
+   "slug": "next-engine",
+   "name": "ネクストエンジン",
+   "kind": "api_spec",
+   "spec_url": "https://developer.next-engine.com/",
+   "basis": "vendor",
+   "checked_on": "2026-11-04",
+   "url": "https://renkeimap.jp/system/next-engine"
+  },
+  {
+   "slug": "next-engine",
+   "name": "ネクストエンジン",
+   "kind": "api_spec",
+   "spec_url": "https://developer.next-engine.com/openapi.json",
+   "basis": "measured",
+   "checked_on": "2026-11-04",
+   "url": "https://renkeimap.jp/system/next-engine"
   },
   {
    "slug": "notion",

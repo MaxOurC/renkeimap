@@ -69,6 +69,7 @@ commands and changes nothing unless run with `--apply`).
 | Past incidents and announced maintenance | `renkeimap_status_history` |
 | What a vendor error message means | `renkeimap_hintpack` |
 | How to connect INTO one system, in full detail | `renkeimap_connect` with `detail: "full"` |
+| Security advisories that concern the technologies they use, and what to do | `renkeimap_security` (pass the technology names) |
 
 ## 4. Rules for the answer
 

@@ -3,7 +3,7 @@
  "license": "CC-BY-4.0",
  "attribution": "IT連携マップ（https://renkeimap.jp/）",
  "about": "https://renkeimap.jp/",
- "count": 87,
+ "count": 91,
  "status_pages": [
   {
    "slug": "air-work",
@@ -131,6 +131,19 @@
    "basis": "measured",
    "checked_on": "2026-08-14",
    "url": "https://renkeimap.jp/system/clius"
+  },
+  {
+   "slug": "cloudsign",
+   "name": "クラウドサイン",
+   "page_url": "https://status.cloudsign.jp/",
+   "tags": [
+    "稼働状況",
+    "ステータスページ",
+    "メンテナンス"
+   ],
+   "basis": "vendor",
+   "checked_on": "2026-10-28",
+   "url": "https://renkeimap.jp/system/cloudsign"
   },
   {
    "slug": "comiru",
@@ -615,6 +628,19 @@
    "url": "https://renkeimap.jp/system/logoform"
   },
   {
+   "slug": "microsoft-365",
+   "name": "Microsoft 365",
+   "page_url": "https://learn.microsoft.com/ja-jp/microsoft-365/enterprise/view-service-health?view=o365-worldwide",
+   "tags": [
+    "サービス正常性",
+    "インシデント",
+    "30 日分"
+   ],
+   "basis": "vendor",
+   "checked_on": "2026-11-23",
+   "url": "https://renkeimap.jp/system/microsoft-365"
+  },
+  {
    "slug": "microsoft-excel",
    "name": "Microsoft Excel",
    "page_url": "https://learn.microsoft.com/ja-jp/microsoft-365/enterprise/view-service-health",
@@ -745,6 +771,19 @@
    "url": "https://renkeimap.jp/system/movo-berth"
   },
   {
+   "slug": "next-engine",
+   "name": "ネクストエンジン",
+   "page_url": "https://next-engine.net/ne-news/",
+   "tags": [
+    "お知らせ",
+    "障害情報",
+    "緊急メンテナンス"
+   ],
+   "basis": "vendor",
+   "checked_on": "2026-11-04",
+   "url": "https://renkeimap.jp/system/next-engine"
+  },
+  {
    "slug": "notion",
    "name": "Notion",
    "page_url": "https://www.notion-status.com/",
@@ -822,6 +861,19 @@
    "basis": "measured",
    "checked_on": "2026-08-01",
    "url": "https://renkeimap.jp/system/rakuraku-seisan"
+  },
+  {
+   "slug": "rakuraku-zaiko",
+   "name": "らくらく在庫",
+   "page_url": "https://zaiko.greenwich.co.jp/category/info-news",
+   "tags": [
+    "お知らせ",
+    "IDCFクラウド",
+    "楽天の定期メンテナンス"
+   ],
+   "basis": "vendor",
+   "checked_on": "2026-11-04",
+   "url": "https://renkeimap.jp/system/rakuraku-zaiko"
   },
   {
    "slug": "salesforce-platform",
